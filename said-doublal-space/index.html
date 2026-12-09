@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAID DOUBLAL — Four Portals Into the Impossible</title>
+  <meta name="description" content="A living sci-fi portfolio by Said Doublal: indie engineering, AI video, creative transmissions, and direct signal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@600;800;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="cosmos-canvas"></canvas><div class="scanlines"></div><div id="cursor-reticle"></div>
+  <header class="hud-topbar">
+    <a class="hud-brand" href="#sector-hero" aria-label="Return to universe"><span class="pulse-dot"></span><span>SAID // DOUBLAL</span></a>
+    <div class="hud-controls">
+      <span class="hud-readout"><span class="readout-label" data-i18n="hudDimensions">PORTALS</span> <b data-i18n="hudDimensionsValue">05</b></span>
+      <button id="hud-warp-btn" class="hud-pill" data-i18n="warpBtn">⚡ WARP DRIVE</button>
+      <button id="hud-voice-btn" class="hud-pill" data-i18n="voiceOn">🔊 VOICE: ON</button>
+      <select id="lang-select" class="lang-select" aria-label="Select language"><option value="en">EN · English</option><option value="fr">FR · Français</option><option value="ar">AR · العربية</option><option value="darija">MA · Darija</option><option value="es">ES · Español</option></select>
+      <button id="settings-open" class="hud-pill settings-trigger" data-i18n="settings">⚙ SETTINGS</button>
+    </div>
+  </header>
+
+  <main class="space-shell">
+    <section class="hero-sector" id="sector-hero">
+      <div class="hero-eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">AN UNAUTHORIZED MAP OF FOUR IMPOSSIBLE PORTALS</span><span class="eyebrow-line"></span></div>
+      <div class="hero-badge" data-i18n="badge">MOROCCO 🇲🇦 // SECTOR 00 // SCI-FI PORTFOLIO</div>
+      <h1 class="hero-title" data-i18n="heroTitle">SAID DOUBLAL</h1>
+      <p class="hero-subtitle" data-i18n="heroSubtitle">One signal, four portals: indie engineering, speculative AI cinema, creative transmissions, and a constellation of direct contact.</p>
+      <p class="hero-manifesto" data-i18n="heroManifesto">Build the instrument. Direct the impossible. Send the signal.</p>
+      <div class="hero-pillars">
+        <span class="pillar-chip" data-i18n="pDev">⚡ PILLAR 01 // RECIPEOWN ENGINEERING</span><span class="pillar-chip" data-i18n="pAi">🧠 PILLAR 02 // AI VIDEO LAB</span><span class="pillar-chip" data-i18n="pCombat">🥊 PILLAR 03 // COMBAT ARENA</span><span class="pillar-chip" data-i18n="pBlog">✍️ PILLAR 04 // TRANSMISSIONS</span><span class="pillar-chip" data-i18n="pComm">📡 PILLAR 05 // HYPER-COMM</span>
+      </div>
+      <div class="zero-g-field" aria-label="Navigate the portals">
+        <button id="orb-tour-btn" class="space-orb-btn primary-orb" data-i18n="orbTour">🚀 Guided Portal Jump</button>
+        <button class="space-orb-btn" data-open-portal="dev" data-i18n="orbDev">💻 Dev Foundry</button>
+        <button class="space-orb-btn" data-open-portal="ai" data-i18n="orbAi">🤖 AI Speculative Lab</button>
+        <button class="space-orb-btn combat-orb" data-open-portal="combat" data-i18n="orbCombat">🥊 Combat Arena</button>
+        <button class="space-orb-btn" data-open-portal="blog" data-i18n="orbBlog">✦ Blog Transmissions</button>
+        <button class="space-orb-btn" data-open-portal="comm" data-i18n="orbContact">📡 Hyper-Comm</button>
+      </div>
+      <div class="hero-coordinate"><span data-i18n="heroLat">LAT 31.7917° N</span><span data-i18n="heroLong">LONG 7.0926° W</span><span data-i18n="heroStatus">STATUS: EXPLORABLE</span></div>
+    </section>
+
+    <section class="world world-dev" id="sector-dev" data-world="dev">
+      <div class="world-portal-mark"><span class="world-number">01</span><span class="world-glyph">⌘</span></div>
+      <header class="sector-header"><div><span class="sector-code" data-i18n="devCode">PILLAR 01 // INDIE SYSTEMS</span><h2 class="sector-title" data-i18n="devTitle">The RECIPEOWN Systems Foundry</h2></div><span class="world-status" data-i18n="devStatus">SIGNAL: SHIPPING PRODUCTS</span></header>
+      <div class="world-intro"><p class="world-lead" data-i18n="devLead">A small studio can still feel like a spacecraft. RECIPEOWN LLC is the engine room where useful mobile products become tactile, quiet interfaces.</p><p data-i18n="devIntro">Enter the machinery behind the screen: network discovery, documents that want to be understood, streaming surfaces, and experiments where every tap is a tiny act of engineering.</p></div>
+      <div id="dev-portals" class="portal-card-grid"></div>
+      <div class="world-console"><div class="console-heading"><span class="console-dot"></span><span data-i18n="devFoundryLabel">LIVE RECIPEOWN INVENTORY</span><span class="console-rule"></span><span class="console-code">RECIPEOWN LLC</span></div><div id="apps-grid" class="holo-grid app-grid"></div></div>
+    </section>
+
+    <section class="world world-ai" id="sector-ai" data-world="ai">
+      <div class="world-portal-mark"><span class="world-number">02</span><span class="world-glyph">✦</span></div>
+      <header class="sector-header"><div><span class="sector-code" data-i18n="aiCode">PILLAR 02 // SPECULATIVE CINEMA</span><h2 class="sector-title" data-i18n="aiTitle">The AI Video Observatory</h2></div><span class="world-status" data-i18n="aiStatus">SIGNAL: IMAGINATION AMPLIFIED</span></header>
+      <div class="world-intro"><p class="world-lead" data-i18n="aiLead">A prompt is not a sentence here. It is a lens, a camera move, a lighting plan, a performance note, and a decision about what the audience should feel.</p><p data-i18n="aiIntro">Said's deep study of Artificial Intelligence becomes a director's console: generative video, cinematic workflows, prompt engineering, LLMs, autonomous agents, and imaginative systems that have not been built yet.</p></div>
+      <div class="pipeline-rail"><div class="pipeline-step"><span>01</span><strong data-i18n="stepObserve">OBSERVE</strong></div><i>→</i><div class="pipeline-step"><span>02</span><strong data-i18n="stepDirect">DIRECT</strong></div><i>→</i><div class="pipeline-step"><span>03</span><strong data-i18n="stepSynthesize">SYNTHESIZE</strong></div><i>→</i><div class="pipeline-step"><span>04</span><strong data-i18n="stepIterate">ITERATE</strong></div></div>
+      <div id="ai-portals" class="portal-card-grid"></div>
+      <div class="classified-teaser"><span class="classified-radar">◉</span><div><span class="card-index" data-i18n="aiClassified">CLASSIFIED ORBITAL FILES</span><p data-i18n="aiLoreDesc">Speculative research files blending real AI mastery with futures that are still hiding behind the event horizon.</p></div><button class="space-orb-btn" data-open-portal="classified" data-i18n="portalOpen">OPEN CLASSIFIED ARCHIVE →</button></div>
+    </section>
+
+    <section class="world world-combat" id="sector-combat" data-world="combat">
+      <div class="world-portal-mark"><span class="world-number">03</span><span class="world-glyph">🥊</span></div>
+      <header class="sector-header"><div><span class="sector-code" data-i18n="combatCode">PILLAR 03 // GRAVITY RING</span><h2 class="sector-title" data-i18n="combatTitle">Moroccan Combat Arena</h2></div><span class="world-status" data-i18n="combatStatus">SIGNAL: FIGHT DISCIPLINE</span></header>
+      <div class="world-intro"><p class="world-lead" data-i18n="combatLead">Outside engineering and cinema, the ring is its own universe. Moroccan Boxing, Kickboxing, and Muay Thai forge calm breath, timing, and distance under pressure.</p><p data-i18n="combatIntro">This world stands completely on its own: eight limbs, footwork geometry, 3-minute round discipline, and the mindset of stepping forward when fatigue arrives.</p></div>
+      <div id="combat-portals" class="portal-card-grid"></div>
+    </section>
+
+    <section class="world world-blog" id="sector-blog" data-world="blog">
+      <div class="world-portal-mark"><span class="world-number">04</span><span class="world-glyph">✎</span></div>
+      <header class="sector-header"><div><span class="sector-code" data-i18n="blogCode">PILLAR 04 // CREATIVE TRANSMISSIONS</span><h2 class="sector-title" data-i18n="blogTitle">The Slipstich Transmission Belt</h2></div><span class="world-status" data-i18n="blogStatus">SIGNAL: IDEAS IN MOTION</span></header>
+      <div class="world-intro"><p class="world-lead" data-i18n="blogLead">Not every useful signal arrives as software. Some arrive as a pattern, a saved image, a paragraph, or a small idea that makes a stranger want to make something.</p><p data-i18n="blogIntro">Slipstich, Pinterest, and Substack form a slower orbit: patterns and printable guides, visual curation, and personal writing sent directly to readers.</p></div>
+      <div class="transmission-board"><div class="transmission-label"><span class="console-dot"></span><span data-i18n="blogFrequency">LIVE CREATIVE FREQUENCIES</span></div><div class="frequency-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div id="blog-portals" class="portal-card-grid"></div>
+    </section>
+
+    <section class="world world-contact" id="sector-contact" data-world="comm">
+      <div class="world-portal-mark"><span class="world-number">05</span><span class="world-glyph">⌁</span></div>
+      <header class="sector-header"><div><span class="sector-code" data-i18n="contactCode">PILLAR 05 // DIRECT SIGNAL NETWORK</span><h2 class="sector-title" data-i18n="contactTitle">The Hyper-Comm Constellation</h2></div><span class="world-status" data-i18n="contactStatus">SIGNAL: OPEN CHANNEL</span></header>
+      <div class="world-intro"><p class="world-lead" data-i18n="contactLead">Every portal is a different way to cross the distance. Choose the frequency that feels natural and send a signal into Said's constellation.</p><p data-i18n="contactIntro">Public signal, direct message, visual archive, or long transmission — the channel is yours to choose.</p></div>
+      <div class="contact-protocol"><span data-i18n="contactIncoming">INCOMING TRANSMISSION</span><strong data-i18n="contactProtocol">SELECT A PORTAL. CROSS THE VOID.</strong><span data-i18n="contactEncryption">ENCRYPTION: PUBLIC / HUMAN</span></div><div id="social-constellation" class="constellation-field"></div>
+    </section>
+    <footer class="cosmic-footer"><span>SAID DOUBLAL · RECIPEOWN LLC · MOROCCO 🇲🇦</span><span data-i18n="footerLine">FOUR PORTALS / ONE SIGNAL / NO BUILD STEP</span></footer>
+  </main>
+
+  <div id="said-character" aria-hidden="true"><div class="character-caption"></div><div class="humanoid"><div class="thruster thruster-left"></div><div class="thruster thruster-right"></div><div class="arm arm-left"><i></i></div><div class="arm arm-right"><i></i></div><div class="torso"><div class="chest-light"></div><div class="chest-mark">S</div></div><div class="neck"></div><div class="helmet"><div class="helmet-rim"></div><img src="assets/said-bot.jpg" alt="" /><div class="visor-glow"></div><div class="mouth-eq"><i></i><i></i><i></i><i></i><i></i></div></div><div class="leg leg-left"></div><div class="leg leg-right"></div><div class="character-shadow"></div></div><button class="character-open" data-i18n="botHint">Talk to SAID — he is moving</button></div>
+
+  <aside id="said-bot-panel" aria-label="SAID AI Assistant"><div class="bot-header"><div class="bot-header-left"><img class="bot-mini-pic" src="assets/said-bot.jpg" alt="SAID" /><div><div class="bot-name" data-i18n="botTwin">SAID // AI TWIN</div><div id="bot-equalizer" class="bot-equalizer"><span></span><span></span><span></span><span></span></div></div></div><div class="bot-actions"><button id="bot-mic-btn" class="bot-icon-btn" data-i18n="micStart" title="Voice input">🎙</button><button id="bot-mute-btn" class="bot-icon-btn" title="Toggle speech">🔊</button><button id="bot-close-btn" class="bot-icon-btn" data-i18n="close" title="Close">✕</button></div></div><div class="bot-world-strip"><span data-i18n="botWorldLabel">LIVING KNOWLEDGE CORE</span><span class="bot-world-pulse"></span><span data-i18n="botWorldHint">FOUR PORTALS ONLINE</span></div><div id="bot-messages" class="bot-messages"></div><div class="bot-quick-chips"><button class="chip-btn" data-i18n="chip1">Who is Said?</button><button class="chip-btn" data-i18n="chip2">Open TV Remote Lab</button><button class="chip-btn" data-i18n="chip3">Show AI Video Lab</button><button class="chip-btn" data-i18n="chip4">Read Slipstich</button><button class="chip-btn" data-i18n="chip5">Open Hyper-Comm</button></div><div class="bot-input-row"><input id="bot-input" type="text" placeholder="Ask SAID, or say: open the AI lab..." /><button id="bot-send-btn" class="bot-send-btn" data-i18n="botSend">SEND</button></div><div class="bot-memory-row"><span id="bot-memory-label" data-i18n="botMemory">MEMORY</span><span id="bot-memory-value">0</span><span class="console-rule"></span><button id="bot-settings-open" class="text-action" data-i18n="settings">⚙ SETTINGS</button></div></aside>
+
+  <div id="portal-modal" class="portal-modal" aria-hidden="true"><div class="portal-backdrop" data-portal-close></div><section class="portal-window" role="dialog" aria-modal="true" aria-labelledby="portal-title"><header class="portal-window-head"><div class="portal-crumbs" id="portal-breadcrumbs"></div><div class="portal-head-actions"><span class="world-status" data-i18n="portalStatus">SUB-DIMENSION ONLINE</span><button class="bot-icon-btn" data-portal-close data-i18n="portalClose">CLOSE PORTAL</button></div></header><div id="portal-content" class="portal-content"></div></section></div>
+  <div id="settings-modal" class="settings-modal" aria-hidden="true"><div class="portal-backdrop" data-settings-close></div><section class="settings-window" role="dialog" aria-modal="true"><header><h2 data-i18n="settings">⚙ SETTINGS</h2><button class="bot-icon-btn" data-settings-close data-i18n="close">CLOSE</button></header><label for="llm-endpoint" data-i18n="endpointLabel">OPTIONAL LLM PROXY URL</label><input id="llm-endpoint" type="url" inputmode="url" placeholder="https://your-worker.example/ask" /><p data-i18n="endpointHint">Saved only in this browser. Never paste an API key here.</p><div id="endpoint-status" class="endpoint-status"></div><div class="settings-actions"><button id="settings-cancel" class="hud-pill" data-i18n="cancel">CANCEL</button><button id="settings-save" class="hud-pill" data-i18n="save">SAVE</button></div></section></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="js/data.js"></script><script src="js/i18n.js"></script><script src="js/space-scene.js"></script><script src="js/sfx.js"></script><script src="js/floating-ui.js"></script><script src="js/character.js"></script><script src="js/portals.js"></script><script src="js/said-bot.js"></script><script src="js/app.js"></script>
+</body>
+</html>
